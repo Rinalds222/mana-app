@@ -1,0 +1,65 @@
+#container {
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-card {
+  background: #111;
+  border-radius: 24px;
+  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+h2 { color: #fff; margin-bottom: 25px; }
+
+.difficulty button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.g { background: #2a5a2a; color: #fff; }
+.y { background: #5a5a2a; color: #fff; }
+.r { background: #5a2a2a; color: #fff; }
+.g:hover, .y:hover, .r:hover { opacity: 0.8; transform: scale(1.02); }
+
+input {
+  width: 80%;
+  padding: 14px;
+  margin: 15px 0;
+  border-radius: 50px;
+  text-align: center;
+  background: #000;
+  color: #fff;
+  border: 2px solid #333;
+}
+
+.minet {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 80%;
+}
+
+p {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 16px;
+  color: #fff;
+  margin-top: 20px;
+}
